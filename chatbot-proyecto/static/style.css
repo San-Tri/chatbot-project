@@ -1,0 +1,91 @@
+/* Estilos generales */
+body {
+    background-color: #f5f5f5; /* Color de fondo suave */
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor del chat */
+.chat-container {
+    max-width: 450px;
+    margin: auto;
+}
+
+.card {
+    border: 2px solid #007bff; /* Borde con color azul */
+    border-radius: 15px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Caja de mensajes */
+.chatbox {
+    height: 500px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+input {
+    border-radius: 10px;
+}
+
+button {
+    border-radius: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.user-message {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 5px 0;
+    align-self: flex-end;
+}
+
+.bot-message {
+    background-color: #e0e0e0;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 5px 0;
+    align-self: flex-start;
+}
+
+/* Mensajes */
+.mensaje {
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 75%;
+    font-size: 14px;
+}
+
+/* Estilos para el usuario */
+.usuario {
+    background: #007bff;
+    color: white;
+    align-self: flex-end;
+    text-align: right;
+}
+
+/* Estilos para el chatbot */
+.chatbot {
+    background: #e9ecef;
+    color: black;
+    align-self: flex-start;
+    text-align: left;
+}
